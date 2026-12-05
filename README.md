@@ -6,7 +6,9 @@
 - Next.js App Router with responsive Bengali-first home page and navigation
 - Passwordless Email OTP login and profile onboarding UI
 - Supabase browser client using `@supabase/ssr`
-- Profile, prayer campaign selector, published campaign listing, daily leaderboard and contact placeholder pages
+- Profile, prayer campaign selector, published campaign listing, daily leaderboard, contact page and protected admin dashboard
+- Admin dashboard can create draft campaigns, publish/close campaigns and review recent private prayer reports with short-lived signed image links
+- Admin RLS migration: `supabase/migrations/202612050001_admin_foundation.sql`
 - Supabase SQL schema is currently kept at repository root as `schema.sql`
 
 ## Not production-ready yet
