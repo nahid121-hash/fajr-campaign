@@ -14,7 +14,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Link href="/" className="gold" style={{ fontWeight: 800, fontSize: 19, whiteSpace: "nowrap" }}>☪ Fajr Campaign</Link>
         <nav className="nav">
           <Link href="/">হোম</Link><Link href="/prayers">নামাজ</Link><Link href="/campaigns">ক্যাম্পেইন</Link>
-          <Link href="/leaderboard">লিডারবোর্ড</Link><Link href="/profile">প্রোফাইল</Link><Link href="/contact">অ্যাডমিন যোগাযোগ</Link>
+          <Link href="/leaderboard">লিডারবোর্ড</Link><Link href="/profile">প্রোফাইল</Link><Link href="/contact">অ্যাডমিন যোগাযোগ</Link><Link href="/admin">অ্যাডমিন</Link>
         </nav>
       </div>
     </header>
