@@ -39,3 +39,7 @@ npm run dev
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
 
 Do not commit `.env.local`, service-role keys, passwords, OTPs, SMTP credentials or other secrets to GitHub.
+
+
+## Preview deployment
+This README update triggers a fresh Vercel preview deployment for the `email-otp-setup` branch.
